@@ -1,0 +1,9 @@
+[package]
+name = "galois-field"
+version = "0.1.0"
+edition = "2021"
+description = "Galois field arithmetic GF(p^n) with polynomial arithmetic, Frobenius endomorphism, and discrete logarithm"
+license = "MIT"
+repository = "https://github.com/SuperInstance/galois-field"
+keywords = ["galois-field", "finite-field", "polynomial", "abstract-algebra", "math"]
+categories = ["cryptography", "mathematics"]
